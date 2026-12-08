@@ -1,0 +1,2 @@
+OrderID,RestaurantName,City,BillAmount,TipAmount,TotalAmount,TipPercentage
+203,Portillo's,Chicago,45.0,9.0,54.0,20.0

@@ -1,9 +1,11 @@
 with latestorder as (
-    select orderid,restaurantid, billamount,ingestedat,
-    row_number() over( partition by orderid order by ingestedat desc) as rn
+    select OrderID ,RestaurantID , BillAmount ,IngestedAt,
+    row_number() over( partition by OrderID order by IngestedAt desc) as rn
      from Staging_Orders )
 
-)
 
-select orderid, restaurantid, billamount, ingestedat
+
+select OrderID, RestaurantID, BillAmount, IngestedAt
 from latestorder where rn = 1
+
+

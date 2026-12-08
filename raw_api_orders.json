@@ -1,0 +1,17 @@
+[
+  {
+    "order_id": 201,
+    "restaurant": {"id": 1, "name": "Shake Shack", "city": "New York"},
+    "payment": {"bill": 32.00, "tip": 6.00, "status": "SUCCESS"}
+  },
+  {
+    "order_id": 202,
+    "restaurant": {"id": 2, "name": "Joe's Pizza", "city": "New York"},
+    "payment": {"bill": 18.50, "tip": 0.00, "status": "FAILED"}
+  },
+  {
+    "order_id": 203,
+    "restaurant": {"id": 4, "name": "Portillo's", "city": "Chicago"},
+    "payment": {"bill": 45.00, "tip": 9.00, "status": "SUCCESS"}
+  }
+]
